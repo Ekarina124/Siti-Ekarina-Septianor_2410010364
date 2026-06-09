@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Dinamis - Siti Ekarina Septianor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loading-spinner"></div>
+        <p>Memuat Portofolio...</p>
+    </div>
+    
+    <!-- Background Bintang -->
+    <div id="starfield"></div>
+    
+    <!-- Header & Navigasi -->
+    <header>
+        <div class="logo">
+            <i class="fas fa-rocket logo-icon"></i>
+            PORTO<span>FOLIO</span>
+        </div>
+        
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="theme-switcher">
+                <div class="theme-btn" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </div>
+            </div>
+            
+            <div class="menu-btn" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="greeting">Hello,</div>
+                <h1 class="hero-title">
+                    I Am <span class="name">Siti Ekarina Septianor</span>
+                </h1>
+                <div class="hero-subtitle" id="dynamic-subtitle">Web & Mobile Developer | UI Learner | Database Enthusiast</div>
+                <div class="role-tags" id="role-tags-container">
+                    <!-- Dynamic roles akan diisi oleh JavaScript -->
+                </div>
+                <p class="hero-description" id="hero-description">
+                    Mahasiswa yang aktif mengembangkan proyek aplikasi menggunakan Flutter dan sistem database. 
+                    Tertarik pada pengembangan web, mobile, dan UI/UX design untuk menciptakan pengalaman digital yang menarik.
+                </p>
+                <a href="#contact" class="cta-button">Let's Talk →</a>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="profile-hologram">
+                    <div class="hologram-ring"></div>
+                    <div class="hologram-ring"></div>
+                    <div class="hologram-ring"></div>
+                    
+                    <div class="profile-image-container" id="profile-image">
+                        <div class="profile-image">
+                            <!--<i class="fas fa-user-astronaut"></i>-->
+                            <img src="profile.png" alt="Profile Image" class="my-photo">
+                        </div>
+                    </div>
+                    
+                    <div class="hologram-data">
+                        <div class="data-point" style="top: 10%; left: 50%;"></div>
+                        <div class="data-point" style="top: 30%; left: 80%;"></div>
+                        <div class="data-point" style="top: 70%; left: 20%;"></div>
+                        <div class="data-point" style="top: 90%; left: 60%;"></div>
+                        <div class="data-point" style="top: 50%; left: 10%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">TENTANG SAYA</h2>
+        
+        <div class="about-content">
+            <div class="hero-visual">
+                <div class="profile-hologram" style="width: 400px; height: 400px;">
+                    <div class="hologram-ring" style="animation-duration: 20s;"></div>
+                    <div class="hologram-ring" style="animation-duration: 15s; width: 70%; height: 70%; top: 15%; left: 15%;"></div>
+                    <div class="hologram-ring" style="animation-duration: 25s; width: 40%; height: 40%; top: 30%; left: 30%;"></div>
+                    
+                    <div class="profile-image-container" style="width: 50%; height: 50%; top: 25%; left: 25%;">
+                        <div class="profile-image">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-text">
+                <p id="about-text-content">
+                    Saya adalah seorang mahasiswa yang bersemangat dalam pengembangan teknologi digital dengan fokus pada Web & Mobile Development. Saya memiliki ketertarikan yang kuat dalam UI/UX Design dan sistem database untuk menciptakan aplikasi yang fungsional dan menarik.
+                </p>
+                <p id="about-text-content-2">
+                    Pengalaman saya termasuk mengembangkan aplikasi mobile menggunakan Flutter, merancang antarmuka pengguna yang intuitif, dan mengimplementasikan sistem database yang efisien. Saya terus belajar dan mengikuti perkembangan teknologi terbaru untuk meningkatkan kemampuan dan kontribusi saya di dunia teknologi.
+                </p>
+                
+                <h3 style="margin-top: 40px; margin-bottom: 20px; color: var(--primary-color);">Keahlian Saya</h3>
+                
+                <div class="skills-filter">
+                    <button class="filter-btn active" data-filter="all">Semua</button>
+                    <button class="filter-btn" data-filter="development">Development</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                    <button class="filter-btn" data-filter="tools">Tools</button>
+                </div>
+                
+                <div class="skills-container" id="skills-container">
+                    <!-- Dynamic skills akan diisi oleh JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">PROYEK TERBARU</h2>
+        
+        <div class="projects-filter">
+            <button class="project-filter-btn active" data-filter="all">Semua Proyek</button>
+            <button class="project-filter-btn" data-filter="flutter">Flutter</button>
+            <button class="project-filter-btn" data-filter="web">Web</button>
+            <button class="project-filter-btn" data-filter="design">UI/UX</button>
+            <button class="project-filter-btn" data-filter="database">Database</button>
+        </div>
+        
+        <div class="projects-grid" id="projects-container">
+            <!-- Dynamic projects akan diisi oleh JavaScript -->
+        </div>
+    </section>
+    
+    <!-- Project Modal -->
+    <div class="project-modal" id="project-modal">
+        <div class="modal-content" id="modal-content">
+            <div class="modal-close" id="modal-close">
+                <i class="fas fa-times"></i>
+            </div>
+            <!-- Dynamic modal content akan diisi oleh JavaScript -->
+        </div>
+    </div>
+    
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">HUBUNGI SAYA</h2>
+        
+        <div class="contact-container">
+            <p id="contact-message">Siap berkolaborasi dalam proyek pengembangan web, mobile, atau desain UI/UX? Mari berbicara tentang ide Anda!</p>
+            
+            <div class="contact-info" id="contact-info">
+                <!-- Dynamic contact info akan diisi oleh JavaScript -->
+            </div>
+            
+            <div class="divider"></div>
+            
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <input type="text" class="form-input" id="name" placeholder=" " required>
+                    <label class="form-label" for="name">Nama Lengkap</label>
+                </div>
+                
+                <div class="form-group">
+                    <input type="email" class="form-input" id="email" placeholder=" " required>
+                    <label class="form-label" for="email">Email</label>
+                </div>
+                
+                <div class="form-group">
+                    <input type="text" class="form-input" id="subject" placeholder=" " required>
+                    <label class="form-label" for="subject">Subjek</label>
+                </div>
+                
+                <div class="form-group">
+                    <textarea class="form-input" id="message" rows="5" placeholder=" " required></textarea>
+                    <label class="form-label" for="message">Pesan Anda</label>
+                </div>
+                
+                <button type="submit" class="cta-button">Kirim Pesan</button>
+            </form>
+            
+            <div class="social-links" id="social-links">
+                <!-- Dynamic social links akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <a href="#home" class="back-to-top" id="back-to-top">
+            <i class="fas fa-arrow-up"></i>
+        </a>
+        <p class="copyright" id="copyright">© 2023 Siti Ekarina Septianor. Semua hak dilindungi.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
